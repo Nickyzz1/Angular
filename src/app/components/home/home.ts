@@ -7,5 +7,8 @@ import { Component } from '@angular/core';
   styleUrl: './home.css'
 })
 export class Home {
-
+  boll = false
+  updateboll(value:boolean){
+    this.boll = value;
+  }
 }
